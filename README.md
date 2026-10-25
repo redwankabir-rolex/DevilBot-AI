@@ -13,7 +13,7 @@
 
 ### On Kali Linux
 ```bash
-git clone https://github.com/YOUR_USERNAME/lab-of-rolex.git
+git clone https://github.com/redwankabir-rolex/lab-of-rolex.git
 cd lab-of-rolex
 chmod +x scripts/*.sh
 sudo ./scripts/install-kali.sh
@@ -22,7 +22,7 @@ rolex  # Launch!
 
 ### On Any System
 ```bash
-git clone https://github.com/YOUR_USERNAME/lab-of-rolex.git
+git clone https://github.com/redwankabir-rolex/lab-of-rolex.git
 cd lab-of-rolex
 npm install
 npm run dev     # Development
