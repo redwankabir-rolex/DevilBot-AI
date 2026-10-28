@@ -4,13 +4,13 @@
 .PHONY: install dev build preview clean run-kali
 
 install:
-	npm install
+	./scripts/ensure-dependencies.sh
 
 dev:
-	npm run dev
+	./scripts/run.sh
 
 build:
-	npm run build
+	./scripts/build.sh
 
 preview:
 	npm run preview
