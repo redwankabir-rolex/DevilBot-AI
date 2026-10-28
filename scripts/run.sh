@@ -5,10 +5,7 @@
 echo "😈 Lab of ROLEX - Starting..."
 cd "$(dirname "$0")/.."
 
-if [ ! -d "node_modules" ]; then
-    echo "[*] Installing dependencies..."
-    npm install
-fi
+source "scripts/ensure-dependencies.sh"
 
 echo "[*] Starting development server..."
-npx vite --host 0.0.0.0 --port 5173
+npm run dev -- --host 0.0.0.0 --port 5173

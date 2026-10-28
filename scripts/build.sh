@@ -1,14 +1,12 @@
 #!/bin/bash
+set -e
 # Lab of ROLEX - Build for Production
 # Usage: ./build.sh
 
 echo "😈 Lab of ROLEX - Building..."
 cd "$(dirname "$0")/.."
 
-if [ ! -d "node_modules" ]; then
-    echo "[*] Installing dependencies..."
-    npm install
-fi
+source "scripts/ensure-dependencies.sh"
 
 echo "[*] Building production bundle..."
 npm run build
