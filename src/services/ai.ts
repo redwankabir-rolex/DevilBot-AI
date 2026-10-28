@@ -48,9 +48,5 @@ function defaultResponse(query: string): string {
 }
 
 export function checkOnlineStatus(): Promise<boolean> {
-  return new Promise(resolve => {
-    const c = new AbortController();
-    const t = setTimeout(() => { c.abort(); resolve(false); }, 5000);
-    fetch('https://api.github.com/zen', { signal: c.signal }).then(() => { clearTimeout(t); resolve(true); }).catch(() => { clearTimeout(t); resolve(false); });
-  });
+  return Promise.resolve(typeof navigator !== 'undefined' && navigator.onLine);
 }
