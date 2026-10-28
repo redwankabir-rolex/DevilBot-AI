@@ -7,10 +7,7 @@ export function SplashScreen({ onComplete }: Props) {
   const [status, setStatus] = useState<'loading'|'online'|'offline'>('loading');
 
   useEffect(() => {
-    const check = async () => {
-      try { const r = await fetch('https://api.github.com/zen', { signal: AbortSignal.timeout(4000) }); setStatus(r.ok ? 'online' : 'offline'); } catch { setStatus('offline'); }
-    };
-    const t1 = setTimeout(() => check(), 600);
+    const t1 = setTimeout(() => setStatus(navigator.onLine ? 'online' : 'offline'), 600);
     const iv = setInterval(() => setProgress(p => Math.min(100, p + 4)), 50);
     const t2 = setTimeout(() => { clearInterval(iv); setProgress(100); setTimeout(() => onComplete(status === 'online'), 400); }, 1800);
     return () => { clearTimeout(t1); clearTimeout(t2); clearInterval(iv); };

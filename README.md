@@ -13,8 +13,8 @@
 
 ### On Kali Linux
 ```bash
-git clone https://github.com/redwankabir-rolex/lab-of-rolex.git
-cd lab-of-rolex
+git clone https://github.com/redwankabir-rolex/DevilBot-AI.git
+cd DevilBot-AI
 chmod +x scripts/*.sh
 sudo ./scripts/install-kali.sh
 rolex  # Launch!
@@ -22,8 +22,8 @@ rolex  # Launch!
 
 ### On Any System
 ```bash
-git clone https://github.com/redwankabir-rolex/lab-of-rolex.git
-cd lab-of-rolex
+git clone https://github.com/redwankabir-rolex/DevilBot-AI.git
+cd DevilBot-AI
 npm install
 npm run dev     # Development
 npm run build   # Production build
@@ -156,5 +156,9 @@ Works offline with built-in Kali knowledge.
 MIT License — Lab of ROLEX
 
 ---
+
+The Kali installer and application do not use GitHub authentication. A GitHub
+account is only needed if the repository itself is private; this public
+repository can be cloned anonymously.
 
 **Made by ROLEX** 🔥
