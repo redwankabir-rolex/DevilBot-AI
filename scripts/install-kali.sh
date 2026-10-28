@@ -35,7 +35,7 @@ echo -e "  Node: $(node --version)"
 echo -e "  npm: $(npm --version)"
 
 echo -e "${GREEN}[+] Installing project dependencies...${NC}"
-npm install
+source "scripts/ensure-dependencies.sh"
 
 echo -e "${GREEN}[+] Building project...${NC}"
 npm run build

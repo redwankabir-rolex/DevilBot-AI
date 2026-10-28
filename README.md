@@ -29,6 +29,19 @@ npm run dev     # Development
 npm run build   # Production build
 ```
 
+If `node_modules` was copied from another operating system, remove it before
+installing dependencies. Native packages such as Vite's bundler are
+platform-specific:
+
+```bash
+rm -rf node_modules
+npm ci
+```
+
+The provided `scripts/run.sh` and `scripts/build.sh` scripts detect stale
+dependencies automatically and reinstall them for the current Linux
+platform.
+
 ### Open in Browser
 ```
 http://localhost:5173          # Dev server
